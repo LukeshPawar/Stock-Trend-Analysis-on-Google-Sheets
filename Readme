@@ -1,0 +1,27 @@
+📈 Stock Trend Analyzer on Google Sheets
+
+Turn Google Sheets into a smart stock analysis dashboard using Google Apps Script.
+
+This project automatically fetches stock price data, analyzes trends, and displays actionable insights directly inside your spreadsheet — no external tools required.
+
+🚀 Features
+
+📊 Automatic stock data retrieval
+
+📈 Trend detection (uptrend/downtrend)
+
+🔄 Scheduled auto-refresh
+
+⚡ Lightweight & easy to customize
+
+🧩 Built entirely with Google Apps Script
+
+🛠 How to Use
+
+Open Google Sheets → Extensions → Apps Script
+
+Paste the project files
+
+Add your API key (if required)
+
+Run the script and start analyzing
